@@ -80,16 +80,16 @@
         <maven.dependency.version>3.11.0</maven.dependency.version>
 
         <maven.compile.plugin.version>3.16.0</maven.compile.plugin.version>
-        <maven.source.plugin.version>3.4.0</maven.source.plugin.version>
+        <maven.source.plugin.version>3.5.0</maven.source.plugin.version>
         <maven.gpg.version>3.2.8</maven.gpg.version>
         <sonatype.nexus.central>0.12.0</sonatype.nexus.central>
         <maven.javadoc.version>3.12.0</maven.javadoc.version>
 
         <maven.plugin.plugin.version>3.9.0</maven.plugin.plugin.version>
         <junit.jupiter.version>6.1.3</junit.jupiter.version>
-        <maven.surefire.version>3.6.1</maven.surefire.version>
+        <maven.surefire.version>3.7.0</maven.surefire.version>
         <jackson.version>3.3.1</jackson.version>
-        <netty.version>4.2.21.Final</netty.version>
+        <netty.version>4.2.22.Final</netty.version>
         <org.eclipse.sisu.version>1.1.2</org.eclipse.sisu.version>
         <bouncycastle.version>1.87</bouncycastle.version>
 
